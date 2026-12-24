@@ -14,7 +14,7 @@ function Contacts(props, ref) {
   });
 
   return (
-    <section className="contacts" id="contacts" ref={ref}>
+    <section className="contacts page-scroll" id="contacts" ref={ref}>
       <h2 className="contacts__title">Контакты</h2>
       <div className="contacts__wrapper" ref={contRef}>
         {inView && (

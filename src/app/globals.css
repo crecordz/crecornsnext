@@ -67,4 +67,10 @@ a {
     --page-padding-bottom: 56px;
     --page-title-margin-bottom: 48px;
   }
+
+  .site-main > section.page-scroll {
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }

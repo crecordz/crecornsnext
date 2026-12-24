@@ -107,7 +107,8 @@
   .contacts__wrapper {
     flex-direction: column;
     gap: 16px;
-    max-height: calc(100dvh - var(--page-padding-top) - var(--page-padding-bottom) - 64px);
+    max-height: none;
+    overflow: visible;
   }
 
   .contacts__map {
@@ -116,6 +117,7 @@
   }
   .contacts {
     padding-top: var(--page-padding-top);
+    padding-bottom: calc(var(--footer-height) + 24px);
   }
 }
 

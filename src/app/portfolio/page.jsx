@@ -113,7 +113,7 @@ function Portfolio() {
   // }, []);
 
   return (
-    <section className={styles.portfolio} ref={ref}>
+    <section className={`${styles.portfolio} page-scroll`} ref={ref}>
       <Script
         src="https://vk.com/js/api/openapi.js?168"
         strategy="afterInteractive"
